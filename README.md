@@ -2,7 +2,10 @@
 
 A modern, privacy-first personal finance dashboard built with **pure HTML, CSS and JavaScript**. No frameworks, no backend, no sign-up — everything runs in your browser and your data never leaves your device.
 
-> 🔗 **Live demo:** `https://itzyash242.github.io/expense-tracker/`
+<img width="2880" height="4686" alt="ExpenseTracker" src="https://github.com/user-attachments/assets/bfe24607-203a-43c3-b4bd-d059574e50e7" />
+
+
+🌐 *Website Link:* (http://localhost/ExpenseTracker/)
 
 ## ✨ Features
 
