@@ -4,8 +4,7 @@ A modern, privacy-first personal finance dashboard built with **pure HTML, CSS a
 
 <img width="2880" height="4686" alt="ExpenseTracker" src="https://github.com/user-attachments/assets/bfe24607-203a-43c3-b4bd-d059574e50e7" />
 
-
-🌐 Live On: https://expensetracker-live.netlify.app
+# Live On: https://expensetracker-live.netlify.app
 
 ## ✨ Features
 
